@@ -1,0 +1,7 @@
+dataset,column,present,n,missing,missing_pct
+kaggle,smoking_status,True,5110,0,0.0
+kaggle,bmi,True,5110,201,3.9334637964774952
+kaggle,avg_glucose_level,True,5110,0,0.0
+harvard,smoking_status,True,43400,13292,30.62672811059908
+harvard,bmi,True,43400,1462,3.3686635944700463
+harvard,avg_glucose_level,True,43400,0,0.0

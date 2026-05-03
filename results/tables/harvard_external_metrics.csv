@@ -1,0 +1,2 @@
+dataset,model_file,threshold_mode,threshold,roc_auc,pr_auc,precision,recall,f1,brier,log_loss,n,positives,negatives,predicted_positives,n_missing_cols_added_harvard,n_missing_cols_added_val
+harvard_external,best_model_kaggle_calibrated_sigmoid.joblib,from_val_f1,0.13635805887855826,0.8580539949056479,0.08897016325904512,0.09137055837563451,0.5057471264367817,0.15477819034590581,0.01848626152010899,0.08281922178858493,43400,783,42617,4334,2,2

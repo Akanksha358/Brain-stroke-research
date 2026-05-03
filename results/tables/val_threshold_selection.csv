@@ -1,0 +1,2 @@
+threshold_mode,chosen_threshold,info_mode,info_chosen_reason,info_val_f1,info_val_precision,info_val_recall
+from_val_f1,0.13635805887855826,from_val_f1,max_f1_on_val,0.3125,0.21978021978021978,0.5405405405405406

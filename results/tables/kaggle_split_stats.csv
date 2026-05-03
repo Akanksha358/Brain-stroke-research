@@ -1,0 +1,4 @@
+split,rows,stroke_rate_%,stroke_1_count,stroke_0_count
+train,3576,4.894,175,3401
+val,767,4.824,37,730
+test,767,4.824,37,730
